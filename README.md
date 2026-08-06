@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
+  <h1>🏭 (주)한국기술자산 (Tech Asset)</h1>
+  <p><b>제조 AX 및 자율제어 공장 운영체제(OS) 전문 기업</b></p>
+  <a href="https://www.techasset.co.kr/">🌐 공식 웹사이트 방문하기</a>
+</div>
 
-<!--
-**HDI-Line2/HDI-Line2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+## 🚀 About Us
+> **"기존 설비 교체 없이, 단순한 데이터 모니터링을 넘어 완벽히 통제되는 AI 지능형 공장으로"**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+(주)한국기술자산은 제조 현장에 가장 필요한 실무형 인공지능(AI)을 제공하는 AX 전문 기업입니다. 화려한 대시보드만 쳐다보며 알람이 울리기만을 기다리는 기존 방식을 탈피하여, 공장 전체를 완벽히 이해하고 통제하는 **'인텔리전트 팩토리'**를 구현합니다. 
+
+POSTECH 등 국내 최고 수준의 AI 연구 인력과 산업 도메인 전문가들이 모여, 실무자에게 새로운 IT 지식을 강요하지 않는 '가장 지독한 실무형 AI 운영 체제'를 만들어갑니다.
+
+<br/>
+
+## 🛠 Our Solutions
+기존 설비는 유지하고 AI는 도입하며, 다가올 로보틱스 시대를 준비합니다.
+
+### 💡 1. KIBO Solution™
+**제조 현장을 완벽하게 이해하는 인공지능 OS**
+- 제조 공정의 자율 제어 및 지능형 관리를 위한 핵심 운영 체제(OS)
+- 현장의 실무자가 즉시 활용 가능한 실무형 AI 기술 제공
+
+### ⚡ 2. HyperFlow.AI™
+**다가올 로보틱스 도입을 위한 AX 엣지 컴퓨팅 인프라 구축 솔루션**
+- 고도화된 제조 로보틱스 환경을 지원하는 엣지 컴퓨팅 인프라
+- 실시간 데이터 처리 및 무결점 생산 제어 환경 구성
+
+<br/>
+
+## 🤝 Industry Validation
+최전선의 산업 리더들이 차세대 파트너로 한국기술자산을 선택했습니다.
+
+* 🥇 **LS ELECTRIC (LS일렉트릭):** 대한민국 자동화 1위 기업과 함께 공장의 표준 운영체제를 정의합니다. (PLC LD 코드 해석 및 생성 서비스 공동 개발)
+* ⚙️ **현대공업:** 단 하나의 오차도 허용하지 않는 생산 최전선에서 결과로 증명합니다. (양산 라인 COLD 2nd 믹싱헤드 & 원료 배합 장치 예지보전 솔루션 적용)
+* 🏗️ **POSCO (포스코):** 기술력과 비전을 인정받아 POSCO IMP 30th를 통해 SEED 투자를 유치했습니다.
+
+<br/>
+
+## 📬 Contact Us
+기술 도입이나 파트너십과 관련하여 언제든 편하게 연락해 주세요.
+
+- 📧 **Email:** [contact@techasset.co.kr](mailto:contact@techasset.co.kr)
+- 🏢 **HQ (본사):** 서울특별시 종로구 종로6 5층 S.빌리지
+- 🔬 **R&D (포항지점):** 경상북도 포항시 남구 청암로 87 309-5호 (포항공과대학교)
+
+<br/>
+
+<div align="center">
+  <p>© 2026. TechAsset Co., Ltd. All rights reserved.</p>
+</div>
